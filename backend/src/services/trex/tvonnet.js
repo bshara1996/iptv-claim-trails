@@ -17,7 +17,7 @@ import { retryWithFreshEmail } from "../../email/base.js";
 
 // ── Config ────────────────────────────────────────────────────────────────────
 
-const TAG = "TVonNet VIP";
+const TAG = "TVonNet VIP (Gmail)";
 const BASE_URL = "https://www.tvonnet.live";
 const FILTER_TEXT = ["tvonnet", "support@tvonnet.live"];
 const TRIAL_HOURS = 24;

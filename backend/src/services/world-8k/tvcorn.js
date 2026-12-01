@@ -73,7 +73,7 @@ export default {
     id: "tvcorn",
     name: TAG,
     description: `${TRIAL_HOURS} Hours`,
-    group: "World 8K",
+    group: "world 8k",
   },
 
   async execute({

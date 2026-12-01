@@ -24,7 +24,7 @@ export default {
     id: "salescorner",
     name: TAG,
     description: `${TRIAL_HOURS} Hours`,
-    group: "not working",
+    group: "other",
   },
 
   async execute({ email, log = () => {} }) {

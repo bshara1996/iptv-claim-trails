@@ -1,6 +1,10 @@
 /**
  * Balkan SBS — free trial via API POST.
- * https://balkaniptv.de/
+ *
+ * Site 1: https://balkaniptv.de
+ * Site 2: https://iptv-balkan.de
+ *
+ *
  * Flow:
  *   1. POST https://api-production-9e079.up.railway.app/api/trials/request — submit trial request.
  *   2. Poll inbox — extract M3U link from credentials email.
@@ -20,6 +24,7 @@ const generateDeviceId = () => {
 const TAG = "Balkan [Foreign] ";
 const TRIAL_URL =
   "https://api-production-9e079.up.railway.app/api/trials/request";
+
 const FILTER_TEXT = ["noreply@scalesystems.store", "Costumer Services"];
 const TRIAL_HOURS = 24;
 
@@ -27,7 +32,7 @@ export default simplePost({
   meta: {
     id: "balkaniptv",
     name: TAG,
-    description: `${TRIAL_HOURS} Hours [1]`,
+    description: `${TRIAL_HOURS} Hours`,
     group: "trex",
   },
   url: TRIAL_URL,

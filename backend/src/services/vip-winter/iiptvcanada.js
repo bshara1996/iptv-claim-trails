@@ -17,9 +17,9 @@ const ownerToken = (email) =>
 export default simplePost({
   meta: {
     id: "iiptvcanada",
-    name: "iIPTV Canada",
+    name: "iIPTV Canada [5 Min]",
     description: "24 Hours",
-    group: "golden",
+    group: "vip winter",
   },
   url: "https://deepskyblue-dotterel-951962.hostingersite.com/api/portfolio/free-trials",
   referer: "https://iiptv-canada.ca/iptv-free-trial/",

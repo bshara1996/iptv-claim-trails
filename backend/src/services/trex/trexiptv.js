@@ -172,7 +172,7 @@ export default {
   meta: {
     id: "trexiptv",
     name: TAG,
-    description: `${TRIAL_HOURS} Hours`,
+    description: `${TRIAL_HOURS} Hours [5 days]`,
     group: "trex",
   },
 

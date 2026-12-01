@@ -36,6 +36,9 @@ const PROVISION_PATH = "/.netlify/functions/w5-provision-trial";
 const SIGNUP_REDIRECT =
   "https%3A%2F%2Fwatch5tv.com%2Fwatch5%2Fauth%2Fcallback%3Fnext%3D%252Fwatch5%252Fdashboard";
 
+// Account password
+const PASSWORD = "123456789";
+
 // Email / inbox settings
 const VERIFY_PATTERN =
   /supabase\.co\/auth\/v1\/verify|watch5tv\.com.*auth.*callback/i;
@@ -101,8 +104,6 @@ export default {
     log = () => {},
   }) {
     const username = email.split("@")[0].replace(/[^a-zA-Z0-9]/g, "");
-    const password = `W5_${username.slice(0, 8)}!2025`;
-
     // Step 1: Register — server sends a verification email.
     log(`[${TAG}] 📝 Registering account...`);
     const signup = await sbApi(
@@ -111,7 +112,7 @@ export default {
         method: "POST",
         body: {
           email,
-          password,
+          password: PASSWORD,
           data: { full_name: username },
           gotrue_meta_security: {},
           code_challenge: null,
@@ -143,7 +144,7 @@ export default {
     log(`[${TAG}] 🔑 Signing in...`);
     const signin = await sbApi(SIGNIN_PATH, {
       method: "POST",
-      body: { email, password },
+      body: { email, password: PASSWORD },
     });
     const token = signin.access_token;
     const userId = signin.user?.id ?? signup.user?.id;

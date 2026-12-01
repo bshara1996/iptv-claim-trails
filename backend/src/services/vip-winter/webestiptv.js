@@ -20,7 +20,7 @@ import { extractInputValue, plainText } from "../../parsing/extractors.js";
 
 // ── Config ────────────────────────────────────────────────────────────────────
 
-const TAG = "WebestIPTV";
+const TAG = "WebestIPTV [Info]";
 const TRIAL_HOURS = 24;
 const PASSWORD = "123456789ghd";
 const FILTER_TEXT = ["WEBESTIPTV", "webestiptv"];
@@ -57,7 +57,7 @@ export default {
     id: "webestiptv",
     name: TAG,
     description: `${TRIAL_HOURS} Hours`,
-    group: "not working",
+    group: "vip winter",
   },
 
   async execute({
